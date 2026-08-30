@@ -1,0 +1,23 @@
+/* Day 30 — Cat Painting
+   Starter stylesheet — edit to meet the requirements in README.md.
+   index.html already links this file. */
+
+body {
+  /* scene: sky + mountain + ground */
+}
+.cat-head {
+  position: relative;
+  /* TODO: head shape, rounded */
+}
+.ear {
+  /* TODO: ears with rotate */
+}
+.eye, .nose, .mouth {
+  position: absolute;
+  /* TODO: place on the face */
+}
+.cat-head::before, .cat-head::after {
+  content: "";
+  /* TODO: whiskers etc via pseudo-elements */
+}
+/* NOTE: keep this HTML untouched — the cat is pure CSS. */
