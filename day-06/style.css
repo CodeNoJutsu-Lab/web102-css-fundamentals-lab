@@ -1,0 +1,31 @@
+/* Day 06 — Profile Card
+   Starter stylesheet — edit to meet the requirements in README.md. */
+
+body {
+  /* TODO: page background + centered card */
+}
+.card {
+  /* TODO: width + max-width, margin auto, padding, radius, shadow */
+}
+.profile {
+  text-align: center;
+}
+.profile-img {
+  /* TODO: round avatar (initials work) */
+}
+.infos {
+  /* TODO: name, role, bio */
+}
+.skills {
+  /* TODO: chips or tags */
+}
+.buttons {
+  display: flex;
+  /* TODO: gap + center */
+}
+.button {
+  /* TODO: base button */
+}
+.button:hover {
+  /* TODO: hover */
+}
