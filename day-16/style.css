@@ -1,0 +1,16 @@
+/* Day 16 — CSS Backgrounds
+   Starter stylesheet — edit to meet the requirements in README.md.
+   index.html already links this file. */
+
+.hero {
+  /* TODO: background url BG/ + cover + center */
+}
+.gradient {
+  /* TODO: linear-gradient */
+}
+.text-gradient {
+  /* TODO: background-clip: text + transparent color */
+}
+.repeating {
+  /* TODO: repeating-linear-gradient */
+}
