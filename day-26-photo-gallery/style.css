@@ -1,0 +1,14 @@
+/* Day 26 — Photo Gallery
+   Starter stylesheet — edit to meet the requirements in README.md.
+   index.html already links this file. */
+
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  /* TODO: justify-content center + gap */
+}
+.gallery img {
+  width: 30rem;
+  height: 15rem;
+  /* TODO: object-fit: cover + border-radius */
+}
