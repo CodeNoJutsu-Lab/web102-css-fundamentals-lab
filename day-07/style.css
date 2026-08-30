@@ -1,0 +1,16 @@
+/* Day 07 — Image Gallery
+   Starter stylesheet — edit to meet the requirements in README.md.
+   index.html already links this file. */
+
+.gallery {
+  display: grid;
+  /* TODO: grid-template-columns with auto-fit/minmax */
+  gap: 12px;
+}
+.gallery img {
+  /* TODO: width 100%, height, object-fit: cover */
+  transition: transform .3s ease;
+}
+.gallery img:hover {
+  /* TODO: zoom with transform */
+}
