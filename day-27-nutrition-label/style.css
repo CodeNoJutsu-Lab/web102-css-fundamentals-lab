@@ -1,0 +1,22 @@
+/* Day 27 — Nutrition Label
+   Starter stylesheet — edit to meet the requirements in README.md.
+   index.html already links this file. */
+
+.label {
+  border: 2px solid black;
+  padding: 10px;
+  max-width: 270px;
+  margin: 20px auto;
+  /* font stack */
+}
+.row {
+  display: flex;
+  /* TODO: space-between with right-aligned values */
+}
+.divider {
+  border-bottom: 1px solid #888989;
+}
+.divider--thick {
+  border-bottom: 8px solid #2f2f2f;
+}
+.bold { font-weight: 800; }
