@@ -1,0 +1,11 @@
+/* Day 04 — The Box Model
+   Starter stylesheet — edit to meet the requirements in README.md.
+   index.html already links this file. */
+
+* { box-sizing: border-box; }
+.card {
+  /* TODO: padding, border, border-radius, margin */
+}
+.card--shadow {
+  /* TODO: box-shadow to give depth */
+}
