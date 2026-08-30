@@ -115,7 +115,8 @@ git checkout day-01
 git checkout day-02
 ```
 
-6. Need a reference? Compare your work with the `solution` branch:
+6. Need a reference? Compare your work with the `solution` branch (start with
+   its `SOLUTIONS.md` index):
 
 ```bash
 git checkout solution
