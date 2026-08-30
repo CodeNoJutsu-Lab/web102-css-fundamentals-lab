@@ -1,0 +1,22 @@
+/* Day 14 — CSS Grid Layout Project
+   Starter stylesheet — edit to meet the requirements in README.md.
+   index.html already links this file. */
+
+.page {
+  display: grid;
+  /* TODO: grid-template-areas skeleton */
+}
+.cards {
+  display: grid;
+  /* TODO: repeat(auto-fit, minmax(250px, 1fr)) */
+  gap: 16px;
+}
+/* Place regions */
+header { grid-area: header; }
+nav { grid-area: nav; }
+main { grid-area: main; }
+aside { grid-area: aside; }
+footer { grid-area: footer; }
+@media (max-width: 768px) {
+  /* TODO: collapse to one column, drop aside */
+}
