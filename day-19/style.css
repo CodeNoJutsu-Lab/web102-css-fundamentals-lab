@@ -1,0 +1,25 @@
+/* Day 19 — CSS Animations
+   Starter stylesheet — edit to meet the requirements in README.md.
+   index.html already links this file. */
+
+.rainbow {
+  animation: rainbow 6s ease-in-out infinite;
+}
+@keyframes rainbow {
+  0% { background-color: #f00; }
+  /* TODO: add stops */
+  100% { background-color: #ff00ff; }
+}
+.spinner {
+  /* TODO: rotate animation + infinite */
+}
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+.loading {
+  /* TODO: filling/pulsing bar */
+}
+@keyframes fill {
+  from { width: 0; }
+  to { width: 100%; }
+}
