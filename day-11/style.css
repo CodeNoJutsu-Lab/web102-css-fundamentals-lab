@@ -1,0 +1,15 @@
+/* Day 11 — CSS Grid Fundamentals
+   Starter stylesheet — edit to meet the requirements in README.md.
+   index.html already links this file. */
+
+.grid {
+  display: grid;
+  /* TODO: grid-template-columns with fr units */
+  gap: 10px;
+}
+.grid .span {
+  /* TODO: grid-column: span 2 */
+}
+.grid .rowspan {
+  /* TODO: grid-row: span 2 */
+}
