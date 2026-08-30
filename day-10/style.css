@@ -1,0 +1,19 @@
+/* Day 10 — Advanced Flexbox
+   Starter stylesheet — edit to meet the requirements in README.md.
+   index.html already links this file. */
+
+.layout {
+  display: flex;
+}
+.layout .grow {
+  flex: 1; /* share space evenly */
+}
+.layout .basis {
+  /* TODO: flex-basis */
+}
+.layout .special {
+  /* TODO: align-self override */
+}
+.layout .front {
+  /* TODO: order -1 */
+}

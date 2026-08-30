@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day 10 — Advanced Flexbox</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Day 10 — Advanced Flexbox</h1>
+    <p>flex-direction: row | row-reverse | column | column-reverse;</p>
+    <table>
+        <tr>
+            <td>
+                <div class="flex-container">
+                    <div class="flex-item">1</div>
+                    <div class="flex-item">2</div>
+                    <div class="flex-item">3</div>
+                    <div class="flex-item">4</div>
+                </div>
+            </td>
+            <td>
+                <div class="flex-container flex-direction_row-reverse">
+                    <div class="flex-item">1</div>
+                    <div class="flex-item">2</div>
+                    <div class="flex-item">3</div>
+                    <div class="flex-item">4</div>
+                </div>
+            </td>
+            <td>
+                <div class="flex-container flex-direction_column">
+                    <div class="flex-item">1</div>
+                    <div class="flex-item">2</div>
+                    <div class="flex-item">3</div>
+                    <div class="flex-item">4</div>
+                </div>
+            </td>
+            <td>
+                <div class="flex-container flex-direction_column-reverse">
+                    <div class="flex-item">1</div>
+                    <div class="flex-item">2</div>
+                    <div class="flex-item">3</div>
+                    <div class="flex-item">4</div>
+                </div>
+            </td>
+        </tr>
+    </table>
+    <p>flex-wrap: nowrap | wrap | wrap-reverse;</p>
+    <table>
+        <tr>
+            <td>
+                <div class="flex-container flex-wrap_nowrap">
+                    <div class="flex-item">1</div>
+                    <div class="flex-item">2</div>
+                    <div class="flex-item">3</div>
+                    <div class="flex-item">4</div>
+                    <div class="flex-item">5</div>
+                    <div class="flex-item">6</div>
+                    <div class="flex-item">7</div>
+                    <div class="flex-item">8</div>
+                </div>
+            </td>
+            <td>
+                <div class="flex-container flex-wrap_wrap">
+                    <div class="flex-item">1</div>
+                    <div class="flex-item">2</div>
+                    <div class="flex-item">3</div>
+                    <div class="flex-item">4</div>
+                    <div class="flex-item">5</div>
+                    <div class="flex-item">6</div>
+                    <div class="flex-item">7</div>
+                    <div class="flex-item">8</div>
+                </div>
+            </td>
+            <td>
+                <div class="flex-container flex-wrap_wrap-reverse">
+                    <div class="flex-item">1</div>
+                    <div class="flex-item">2</div>
+                    <div class="flex-item">3</div>
+                    <div class="flex-item">4</div>
+                    <div class="flex-item">5</div>
+                    <div class="flex-item">6</div>
+                    <div class="flex-item">7</div>
+                    <div class="flex-item">8</div>
+                </div>
+            </td>
+        </tr>
+    </table>
+    <p>justify-content: flex-start | flex-end | center | space-between | space-around | space-evenly | start | end | left | right ... + safe | unsafe;</p>
+    <table>
+        <tr>
+            <td>
+                <div class="flex-container justify-content_flex-start">
+                    <div class="flex-item">1</div>
+                    <div class="flex-item">2</div>
+                    <div class="flex-item">3</div>       
+                </div>
+            </td>
+            <td>
+                <div class="flex-container justify-content_flex-end">
+                    <div class="flex-item">1</div>
+                    <div class="flex-item">2</div>
+                    <div class="flex-item">3</div>     
+                </div>
+            </td>
+            <td>
+                <div class="flex-container justify-content_center">
+                    <div class="flex-item">1</div>
+                    <div class="flex-item">2</div>
+                    <div class="flex-item">3</div>
+                </div>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <div class="flex-container justify-content_space-between">
+                    <div class="flex-item">1</div>
+                    <div class="flex-item">2</div>
+                    <div class="flex-item">3</div>       
+                </div>
+            </td>
+            <td>
+                <div class="flex-container justify-content_space-around">
+                    <div class="flex-item">1</div>
+                    <div class="flex-item">2</div>
+                    <div class="flex-item">3</div>     
+                </div>
+            </td>
+            <td>
+                <div class="flex-container justify-content_space-evenly">
+                    <div class="flex-item">1</div>
+                    <div class="flex-item">2</div>
+                    <div class="flex-item">3</div>
+                </div>
+            </td>
+        </tr>
+    </table>
+    <p>align-items: stretch | flex-start | flex-end | center | baseline | first baseline | last baseline | start | end | self-start | self-end + ... safe | unsafe;</p>
+    <table>
+        <tr>
+            <td>
+                <div class="flex-container align-items_flex-start">
+                    <div class="flex-item">1</div>
+                    <div class="flex-item">2</div>
+                    <div class="flex-item">3</div>       
+                </div>
+            </td>
+            <td>
+                <div class="flex-container align-items_flex-end">
+                    <div class="flex-item">1</div>
+                    <div class="flex-item">2</div>
+                    <div class="flex-item">3</div>     
+                </div>
+            </td>
+            <td>
+                <div class="flex-container align-items_center">
+                    <div class="flex-item">1</div>
+                    <div class="flex-item">2</div>
+                    <div class="flex-item">3</div>
+                </div>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <div class="flex-container align-items_stretch">
+                    <div class="flex-item">1</div>
+                    <div class="flex-item">2</div>
+                    <div class="flex-item">3</div>       
+                </div>
+            </td>
+            <td>
+                <div class="flex-container align-items_baseline">
+                    <div class="flex-item">1</div>
+                    <div class="flex-item" style="height: 100px;">2</div>
+                    <div class="flex-item" style="height: 65px;">3</div>     
+                </div>
+            </td>
+        </tr>
+    </table>
+    <p>align-content: flex-start | flex-end | center | space-between | space-around | space-evenly | stretch | start | end | baseline | first baseline | last baseline + ... safe | unsafe;</p>
+    <table>
+        <caption>Note: This property only takes effect on multi-line flexible containers, where flex-wrap is set to either wrap or wrap-reverse). A single-line flexible container (i.e. where flex-wrap is set to its default value, no-wrap) will not reflect align-content.</caption>
+        <tr>
+            <td>
+                <div class="flex-container align-content align-content_flex-start">
+                    <div class="flex-item">1</div>
+                    <div class="flex-item">2</div>
+                    <div class="flex-item">3</div>
+                    <div class="flex-item">4</div>
+                    <div class="flex-item">5</div>
+                    <div class="flex-item">6</div>
+                    <div class="flex-item">7</div>
+                    <div class="flex-item">8</div>
+                </div>
+            </td>
+            <td>
+                <div class="flex-container align-content align-content_flex-end">
+                    <div class="flex-item">1</div>
+                    <div class="flex-item">2</div>
+                    <div class="flex-item">3</div>
+                    <div class="flex-item">4</div>
+                    <div class="flex-item">5</div>
+                    <div class="flex-item">6</div>
+                    <div class="flex-item">7</div>
+                    <div class="flex-item">8</div>
+                </div>
+            </td>
+            <td>
+                <div class="flex-container align-content align-content_center">
+                    <div class="flex-item">1</div>
+                    <div class="flex-item">2</div>
+                    <div class="flex-item">3</div>
+                    <div class="flex-item">4</div>
+                    <div class="flex-item">5</div>
+                    <div class="flex-item">6</div>
+                    <div class="flex-item">7</div>
+                    <div class="flex-item">8</div>
+                </div>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <div class="flex-container align-content align-content_stretch">
+                    <div class="flex-item">1</div>
+                    <div class="flex-item">2</div>
+                    <div class="flex-item">3</div>
+                    <div class="flex-item">4</div>
+                    <div class="flex-item">5</div>
+                    <div class="flex-item">6</div>
+                    <div class="flex-item">7</div>
+                    <div class="flex-item">8</div>
+                </div>
+            </td>
+            <td>
+                <div class="flex-container align-content align-content_space-between">
+                    <div class="flex-item">1</div>
+                    <div class="flex-item">2</div>
+                    <div class="flex-item">3</div>
+                    <div class="flex-item">4</div>
+                    <div class="flex-item">5</div>
+                    <div class="flex-item">6</div>
+                    <div class="flex-item">7</div>
+                    <div class="flex-item">8</div>
+                </div>
+            </td>
+            <td>
+                <div class="flex-container align-content align-content_space-around">
+                    <div class="flex-item">1</div>
+                    <div class="flex-item">2</div>
+                    <div class="flex-item">3</div>
+                    <div class="flex-item">4</div>
+                    <div class="flex-item">5</div>
+                    <div class="flex-item">6</div>
+                    <div class="flex-item">7</div>
+                    <div class="flex-item">8</div>
+                </div>
+            </td>
+        </tr>
+    </table>
+    <p>order : integer</p>
+    <table>
+        <tr>
+            <td>
+                <div class="flex-container order">
+                    <div class="flex-item order-5">1</div>
+                    <div class="flex-item order-4">2</div>
+                    <div class="flex-item order-8">3</div>
+                    <div class="flex-item order-3">4</div>
+                    <div class="flex-item order-7">5</div>
+                    <div class="flex-item order-2">6</div>
+                    <div class="flex-item order-6">7</div>
+                    <div class="flex-item order-1">8</div>
+                </div>
+            </td>
+        </tr>
+    </table>
+    <p>flex-grow : integer</p>
+    <table>
+        <tr>
+            <td>
+                <div class="flex-container flex-grow">
+                    <div class="flex-item flex-grow-1">1</div>
+                    <div class="flex-item flex-grow-4">2</div>
+                    <div class="flex-item flex-grow-2">3</div>
+                    <div class="flex-item flex-grow-3">4</div>
+                </div>
+            </td>
+        </tr>
+    </table>
+    <p>flex-shrink : integer</p>
+    <table>
+        <tr>
+            <td>
+                <div class="flex-container flex-shrink">
+                    <div class="flex-item flex-shrink-1">1</div>
+                    <div class="flex-item flex-shrink-4">2</div>
+                    <div class="flex-item flex-shrink-2">3</div>
+                    <div class="flex-item flex-shrink-3">4</div>
+                </div>
+            </td>
+        </tr>
+    </table>
+    <p>flex-basis : integer</p>
+    <img src="img/rel-vs-abs-flex.svg" alt="flex-basis illustration">
+    <table>
+        <tr>
+            <td>
+                <div class="flex-container flex-basis">
+                    <div class="flex-item flex-basis-1">1</div>
+                    <div class="flex-item flex-basis-4">2</div>
+                    <div class="flex-item flex-basis-2">3</div>
+                    <div class="flex-item flex-basis-3">4</div>
+                </div>
+            </td>
+        </tr>
+    </table>
+
+    <p>align-self: auto | flex-start | flex-end | center | baseline | stretch;</p>
+    <table>
+        <tr>
+            <td>
+                <div class="flex-container flex-basis">
+                    <div class="flex-item flex-basis-1">1</div>
+                    <div class="flex-item flex-basis-4 align-self_flex-start">2</div>
+                    <div class="flex-item flex-basis-2">3</div>
+                    <div class="flex-item flex-basis-3 align-self_flex-end">4</div>
+                </div>
+            </td>
+        </tr>
+    </table>
+</body>
+</html>
