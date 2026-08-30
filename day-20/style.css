@@ -1,0 +1,21 @@
+/* Day 20 — Portfolio Homepage
+   Starter stylesheet — edit to meet the requirements in README.md.
+   index.html already links this file. */
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  /* pad it */
+}
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.avatar {
+  /* TODO: initials avatar */
+}
+.projects {
+  /* TODO: responsive grid */
+}
+/* Design YOUR brand — colors, font, vibe are up to you. */
