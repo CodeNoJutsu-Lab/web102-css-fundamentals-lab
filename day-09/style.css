@@ -1,0 +1,20 @@
+/* Day 09 — Flexbox Fundamentals
+   Starter stylesheet — edit to meet the requirements in README.md.
+   index.html already links this file. */
+
+.flex-row {
+  display: flex;
+  /* TODO: justify-content, align-items, gap */
+}
+.flex-column {
+  display: flex;
+  flex-direction: column;
+}
+.card-center {
+  display: flex;
+  /* TODO: center both axes */
+}
+.wrap {
+  display: flex;
+  flex-wrap: wrap;
+}
