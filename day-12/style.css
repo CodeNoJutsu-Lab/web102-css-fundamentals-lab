@@ -1,0 +1,16 @@
+/* Day 12 — Advanced CSS Grid
+   Starter stylesheet — edit to meet the requirements in README.md.
+   index.html already links this file. */
+
+.layout {
+  display: grid;
+  /* TODO: grid-template-areas for header/nav/main/aside/footer */
+}
+.layout header { /* TODO: grid-area: header */ }
+.layout nav { /* TODO */ }
+.layout main { /* TODO */ }
+.layout aside { /* TODO */ }
+.layout footer { /* TODO */ }
+@media (max-width: 768px) {
+  /* TODO: stack everything into one column */
+}
