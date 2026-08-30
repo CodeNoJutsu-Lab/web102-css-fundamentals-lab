@@ -1,0 +1,24 @@
+/* Day 17 — CSS Transitions
+   Starter stylesheet — edit to meet the requirements in README.md.
+   index.html already links this file. */
+
+.btn {
+  /* TODO: base */
+  transition: background-color .3s ease;
+}
+.btn:hover {
+  /* TODO: new background */
+}
+.card {
+  /* TODO: base */
+  transition: transform .3s ease, box-shadow .3s ease;
+}
+.card:hover {
+  /* TODO: lift */
+}
+.delay {
+  /* TODO: transition-delay */
+}
+.curve {
+  /* TODO: cubic-bezier timing */
+}
