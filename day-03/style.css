@@ -1,0 +1,11 @@
+/* Day 03 — CSS Selectors
+   Starter stylesheet — edit to meet the requirements in README.md.
+   index.html already links this file. */
+
+/* Element, class, id, combinators, pseudo-classes */
+p { /* element selector TODO */ }
+.highlight { /* class selector TODO */ }
+#header { /* id selector TODO */ }
+.container > p { /* direct children TODO */ }
+li:hover { /* pseudo-class TODO */ }
+li:nth-child(odd) { /* even/odd striping TODO */ }
