@@ -1,0 +1,17 @@
+/* Day 23 — Colored Markers
+   Starter stylesheet — edit to meet the requirements in README.md.
+   index.html already links this file. */
+
+.marker {
+  width: 200px;
+  height: 25px;
+  margin: 10px auto;
+  /* TODO: gradient background per color */
+}
+.red { background: linear-gradient(rgb(122, 74, 14), rgb(245, 62, 113), rgb(162, 27, 27)); }
+.green { /* TODO: green gradient */ }
+.blue { /* TODO: blue gradient */ }
+.cap { /* TODO: cap shape */ }
+.sleeve {
+  /* TODO: sleeve + opacity */
+}
