@@ -1,0 +1,21 @@
+/* Day 28 — Accessible Quiz
+   Starter stylesheet — edit to meet the requirements in README.md.
+   index.html already links this file. */
+
+header {
+  position: fixed;
+  top: 0;
+  /* full width */
+}
+main {
+  /* TODO: padding-top for the fixed header */
+}
+.q-blocks {
+  /* TODO: grid/flex for question blocks */
+}
+.answers :nth-of-type(odd) {
+  /* TODO: alternate answer styling */
+}
+html {
+  scroll-behavior: smooth;
+}
