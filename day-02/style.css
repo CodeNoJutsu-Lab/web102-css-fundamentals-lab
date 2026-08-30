@@ -1,0 +1,14 @@
+/* Day 02 — Colors & Units
+   Starter stylesheet — edit to meet the requirements in README.md.
+   index.html already links this file. */
+
+/* Color it in hexadecimal, rgb(), and hsl() */
+.card {
+  /* TODO: hex background, px border */
+}
+.accent {
+  /* TODO: rgba or transparent background */
+}
+.hero {
+  min-height: 100vh; /* viewport trick from the README */
+}
