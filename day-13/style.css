@@ -1,0 +1,23 @@
+/* Day 13 — Flexbox Layout Project
+   Starter stylesheet — edit to meet the requirements in README.md.
+   index.html already links this file. */
+
+/* Full page skeleton */
+header {
+  display: flex;
+  /* TODO: space-between + align-items center */
+}
+.hero {
+  /* TODO: flex column, centered */
+}
+.services {
+  display: flex;
+  flex-wrap: wrap;
+  /* TODO: gap */
+}
+.service-card {
+  /* TODO: flex-basis for responsive cards */
+}
+footer {
+  /* TODO: flex columns */
+}
