@@ -1,0 +1,14 @@
+/* Day 01 — CSS Fundamentals
+   Starter stylesheet — edit to meet the requirements in README.md.
+   index.html already links this file. */
+
+body {
+  /* TODO: pick a background color */
+}
+h1 {
+  /* TODO: color + font-size */
+  text-align: center;
+}
+p {
+  /* TODO: line-height + max-width + margin auto */
+}
