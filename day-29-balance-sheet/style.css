@@ -1,0 +1,20 @@
+/* Day 29 — Balance Sheet
+   Starter stylesheet — edit to meet the requirements in README.md.
+   index.html already links this file. */
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+tr:nth-child(even) {
+  /* TODO: striping */
+}
+th {
+  /* TODO: header styling */
+}
+.total {
+  /* TODO: summary row emphasis */
+}
+.table-wrap {
+  /* TODO: overflow-x auto for mobile */
+}
