@@ -1,0 +1,24 @@
+/* Day 21 — Animated Homepage
+   Starter stylesheet — edit to meet the requirements in README.md.
+   index.html already links this file. */
+
+.hero {
+  /* TODO: hero styles */
+}
+.float {
+  animation: float 3s ease-in-out infinite;
+}
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-12px); }
+}
+.card:hover {
+  /* TODO: lift/zoom/glow */
+}
+.title-in {
+  /* TODO: entrance animation on load */
+}
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
