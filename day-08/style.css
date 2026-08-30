@@ -1,0 +1,22 @@
+/* Day 08 — CSS Positioning
+   Starter stylesheet — edit to meet the requirements in README.md.
+   index.html already links this file. */
+
+.relative {
+  position: relative;
+  /* TODO: top/left offset */
+}
+.absolute {
+  position: absolute;
+  /* TODO: anchor top-right of parent */
+}
+.fixed {
+  position: fixed;
+  /* TODO: pin to viewport */
+}
+.sticky {
+  position: sticky;
+  /* TODO: top: 0 */
+}
+.layer-a { z-index: 1; }
+.layer-b { z-index: 2; }
