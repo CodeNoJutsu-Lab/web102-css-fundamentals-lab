@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day 15 — CSS Typography</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   <h1>Day 15 — CSS Typography</h1> 
+   <table>
+        <thead>
+            <tr>
+                <th>CSS Property</th>
+                <th>Details</th>
+                <th>Possible values</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>font-style</td>
+                <td>Style of the font.</td>
+                <td>italic, oblique</td>
+            </tr>
+            <tr>
+                <td>font-variant</td>
+                <td>Variant of the font.</td>
+                <td>normal, small-caps</td>
+            </tr>
+            <tr>
+                <td>font-weight</td>
+                <td>Weight of the font.</td>
+                <td>normal, bold, or a numeric value from 100 to 900</td>
+            </tr>
+            <tr>
+                <td>font-size</td>
+                <td>Size of the font.</td>
+                <td>%, px, em, or any valid CSS unit</td>
+            </tr>
+            <tr>
+                <td>line-height</td>
+                <td>Line height.</td>
+                <td>%, px, em, or any valid CSS unit</td>
+            </tr>
+            <tr>
+                <td>font-family</td>
+                <td>Font family name.</td>
+                <td>Font family name (e.g. Arial, Verdana)</td>
+            </tr>
+            <tr>
+                <td>color</td>
+                <td>Color of the font.</td>
+                <td>red, #00FF00, hsl(240, 100%, 50%), etc.</td>
+            </tr>
+            <tr>
+                <td>font-stretch</td>
+                <td>Stretch or condensation of the font.</td>
+                <td>normal, ultra-condensed, extra-condensed, condensed, semi-condensed, semi-expanded, expanded, extra-expanded, ultra-expanded</td>
+            </tr>
+            <tr>
+                <td>text-align</td>
+                <td>Text alignment.</td>
+                <td>start, end, left, right, center, justify, match-parent</td>
+            </tr>
+            <tr>
+                <td>text-decoration</td>
+                <td>Text decoration.</td>
+                <td>none, underline, overline, line-through, initial, inherit</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <q>
+        Simplicity is the ultimate sophistication. 
+    </q>
+    <div>
+        <h3>📚Font Size</h3>
+        <div id="element-one">Hello I am some text.</div>
+        <div id="element-two">Hello I am some smaller text.</div>
+        <div id="element-three">Hello I am some larger text.</div>
+    </div>
+    <div>
+        <h3>📚Text Direction</h3>
+        <div class="ltr">
+            Lorem ipsum dolor sit amet, consectetur adipisicing elit. Tempore sit velit enim illo, amet maxime recusandae! Facilis non delectus autem consectetur nemo perferendis deleniti numquam nesciunt omnis. Accusamus, nostrum praesentium!
+        </div><br>
+        <div class="rtl">
+            Lorem ipsum dolor sit amet, consectetur adipisicing elit. Tempore sit velit enim illo, amet maxime recusandae! Facilis non delectus autem consectetur nemo perferendis deleniti numquam nesciunt omnis. Accusamus, nostrum praesentium!
+        </div><br>
+        <table>
+            <tr>
+                <td>
+                    <div class="vertical-rtl">
+                        HELLO WORLD
+                    </div>
+                </td>
+                <td>
+                    <div class="vertical-ltr">
+                        Just Do It
+                    </div>
+                </td>
+            </tr>
+        </table>
+        <h3>📚Font stack</h3>
+        <p class="font-stack1">font-family: 'Segoe UI', Tahoma, sans-serif;</p>
+        <p class="font-stack2">font-family: Consolas, 'Courier New', monospace;</p>
+    </div>
+    <h3>📚Text Shadow</h3>
+    <h1 class="Shadow1">Shadow without blur radius</h1>
+    <h1 class="Shadow2">Shadow with blur radius</h1>
+    <h1 class="Shadow3">Multiple Shadows</h1>
+    <h3>📚Text Transform</h3>
+    <p class="example1">
+        all letters in uppercase <!-- "ALL LETTERS IN UPPERCASE" -->
+    </p>
+    <p class="example2">
+        all letters in capitalize <!-- "All Letters In Capitalize (Sentence Case)" -->
+    </p>
+    <p class="example3">
+        all letters in lowercase <!-- "all letters in lowercase" -->
+    </p>
+    <h3>📚Letter Spacing</h3>
+    <div class="letter-spacing1">
+        Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quam quo architecto tempore neque enim? Voluptatibus laudantium accusamus provident reiciendis quae dolorum corrupti alias quaerat.
+    </div><br>
+    <div class="letter-spacing2">
+        Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quam quo architecto tempore neque enim? Voluptatibus laudantium accusamus provident reiciendis quae dolorum corrupti alias quaerat.
+    </div><br>
+    <div class="letter-spacing3">
+        Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quam quo architecto tempore neque enim? Voluptatibus laudantium accusamus provident reiciendis quae dolorum corrupti alias quaerat.
+    </div><br>
+    <div class="letter-spacing4">
+        Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quam quo architecto tempore neque enim? Voluptatibus laudantium accusamus provident reiciendis quae dolorum corrupti alias quaerat.
+    </div><br>
+    <h3>📚Text Indent</h3>
+    <div class="text-indent1">
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit.Lorem ipsum dolor sit amet, consectetur adipisicing elit. Tempore sit velit enim illo, ametLorem ipsum dolor sit amet, consectetur adipisicing elit. Tempore sit velit enim illo, amet Tempore sit velit enim illo, amet
+    </div><br>
+    <div class="text-indent2">
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Tempore sit velit enim illo, ametLorem ipsum dolor sit amet, consectetur adipisicing elit. Tempore sit velit enim illo, ametLorem ipsum dolor sit amet, consectetur adipisicing elit. Tempore sit velit enim illo, amet
+    </div>
+    <br>
+    <h3>📚Text Decoration</h3>
+    <h2 class="text-deco1">text-decoration: none;</h2>
+    <h2 class="text-deco2">text-decoration: overline;</h2>
+    <h2 class="text-deco3">text-decoration: line-through;</h2>
+    <h2 class="text-deco4">text-decoration: underline;</h2>
+    <h2 class="text-deco5">text-decoration: underline dotted red;</h2>
+    <h2 class="text-deco6">text-decoration: underline wavy blue;</h2>
+
+    <h3>📚Word Spacing</h3>
+    <p class="word-spacing1">As much mud in the streets as if the waters had but newly retired from the face of the earth, and it would not be wonderful to meet a Megalosaurus, forty feet long or so, waddling like an elephantine lizard up Holborn Hill.</p>
+    <p class="word-spacing2">As much mud in the streets as if the waters had but newly retired from the face of the earth, and it would not be wonderful to meet a Megalosaurus, forty feet long or so, waddling like an elephantine lizard up Holborn Hill.</p>
+    <p class="word-spacing3">As much mud in the streets as if the waters had but newly retired from the face of the earth, and it would not be wonderful to meet a Megalosaurus, forty feet long or so, waddling like an elephantine lizard up Holborn Hill.</p>
+    <p class="word-spacing4">As much mud in the streets as if the waters had but newly retired from the face of the earth, and it would not be wonderful to meet a Megalosaurus, forty feet long or so, waddling like an elephantine lizard up Holborn Hill.</p>
+
+    <h3>📚Font Variant</h3>
+    <p class="smallcaps">
+        Documentation about CSS Fonts
+        <br>
+        aNd ExAmpLe
+    </p>
+</body>
+</html>

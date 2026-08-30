@@ -1,0 +1,18 @@
+/* Day 15 — CSS Typography
+   Starter stylesheet — edit to meet the requirements in README.md.
+   index.html already links this file. */
+
+/* TODO: @import or link a Google Font in the HTML */
+body {
+  font-family: /* TODO: font stack with fallbacks */;
+  line-height: 1.6;
+}
+h1, h2 {
+  /* TODO: letter-spacing, text-transform */
+}
+table {
+  /* TODO: style the reference table */
+}
+.hero-title {
+  /* TODO: text-shadow */
+}
