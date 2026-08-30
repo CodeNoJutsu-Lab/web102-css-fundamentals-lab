@@ -1,0 +1,24 @@
+/* Day 25 — Rothko Painting
+   Starter stylesheet — edit to meet the requirements in README.md.
+   index.html already links this file. */
+
+.frame {
+  border: 50px solid black;
+  padding: 50px;
+  width: 500px;
+  margin: 20px auto;
+}
+.canvas {
+  /* TODO: canvas background */
+}
+.one {
+  /* TODO: size + color */
+  border-radius: 6px;
+  filter: blur(3px);
+}
+.two {
+  /* TODO: size + color, slightly rotated */
+}
+.three {
+  /* TODO: size + color */
+}
