@@ -1,0 +1,165 @@
+body{
+    background-color: rgb(0, 0, 0);
+}
+h1{
+    color: rgb(255, 255, 255);
+    font-family: "Press Start 2P", "consolas", sans-serif;
+}
+p{
+    background-color: gray;
+    color: white;
+    font-family: "consolas", monospace;
+    font-style: italic;
+    font-weight: bold;
+    padding: 5px;
+}
+/* This is a CSS comment
+#p1{
+    color: tomato;
+}*/
+.odd{
+    color: blueviolet;
+}
+.even{
+    color: green;
+    text-decoration: black wavy underline;
+    font-size: 25px;
+}
+#borders{
+    padding: 8px;
+    border-top-style: dashed;
+    border-bottom-style: dotted;
+    border-left-style: groove;
+    border-right-style: ridge;
+    border-left-width: 10px;
+    border-left-color: rgb(168, 6, 218);
+}
+.border1{
+    border-style: dashed;
+    border-width: 5px;
+    border-color: red;
+    padding: 5px;
+}
+.border2{
+    border-style: outset;
+    border-width: 5px;
+    border-color: gold;
+    padding: 5px;
+    border-radius: 10px;
+}
+.border3{
+    border-style: groove;
+    border-width: 5px;
+    border-color: rgb(0, 179, 255);
+    padding: 5px;
+    border-radius: 20px;
+}
+.border4{
+    border-style: solid;
+    border-width: 5px;
+    border-color: rgb(47, 255, 0);
+    padding: 5px;
+    border-radius: 5px;
+}
+#backgrounds{
+    padding: 5px;
+    background-image: url(img/bg.jpg);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center;
+    background-size: cover;}
+#bg1{
+    border: 1px solid black;
+    background: linear-gradient( rgb(187, 0, 255), rgb(47, 255, 0));
+}
+#bg3{
+    background-color: rgb(0, 179, 255);
+}
+
+#box1{
+    color: rgb(0, 0, 0);
+    border: 5px solid rgb(255, 0, 0);
+    width: 250px;
+    height: 250px;
+    background-color: greenyellow;
+    /* margin-top: 50px;
+    margin-left: 50px;
+    margin-bottom: 50px; */
+    margin: 50px;
+}
+#box2{
+    color: rgb(0, 0, 0);
+    border: 5px solid rgb(255, 0, 0);
+    width: 250px;
+    height: 250px;
+    background-color: rgb(47, 154, 255);
+    margin-left: auto;
+    margin-right: auto;
+}
+#float{
+    background-color: rgb(255, 255, 255);
+    padding: 5px;
+}
+#float img{
+    float: right;
+}
+#float #img2{
+    float: left;
+}
+#float p{
+    background-color: white;
+    color: rgb(0, 0, 0);
+}
+
+#position1{
+    border: 1px solid red;
+    height: 300px;
+    width: 300px;
+    background-color: rgb(47, 154, 255);
+    position: relative;
+    top: 50px;
+    left: 50px
+}
+#position2{
+    border: 1px solid red;
+    height: 150px;
+    width: 150px;
+    background-color: rgb(47, 255, 61);
+    position: relative;
+    top: 20px;
+    left: 150px
+}
+#position3{
+    border: 1px solid red;
+    height: 300px;
+    width: 300px;
+    background-color: rgb(255, 234, 47);
+    position: relative;
+    left: 250px;
+}
+#position4{
+    border: 1px solid red;
+    height: 100px;
+    width: 100px;
+    background-color: rgb(92, 47, 255);
+    position: absolute;
+    top: 100px;
+    left: 100px;
+}
+#position5{
+    height: 100px;
+    width: 100%;
+    background-color: saddlebrown;
+    border: 1px solid red;
+    position: fixed;
+    top: 0px;
+}
+#position6{
+    height: 100px;
+    width: 100%;
+    background-color: rgb(2, 7, 109);
+    border: 1px solid red;
+    position: sticky;
+    bottom: 0px;
+    top: 0px;
+}

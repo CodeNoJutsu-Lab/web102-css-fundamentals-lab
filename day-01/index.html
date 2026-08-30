@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day 01 — CSS Fundamentals</title>
+    <link rel="stylesheet" href="style.css" type="text/css">
+    <!-- internal css -->
+    <style>
+        #internal-css {
+            background-color: #565050;
+            padding: 3px;
+            margin: 2px;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        #internal-css h2 {
+            color: #f9aa00;
+        }
+        #internal-css p {
+            color: #ffffff;
+            font-weight: bold;
+        }
+    </style>
+
+</head>
+<body>
+    <h1>Day 01 — CSS Fundamentals</h1>
+    <!-- inline styles -->
+    <p style="color: blue;">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Excepturi libero nihil ullam obcaecati laborum adipisci, minus eius aut, reiciendis dolorum corrupti repellat explicabo aspernatur pariatur doloribus suscipit assumenda sapiente tempora?</p>
+    <p style="color: brown;">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Excepturi libero nihil ullam obcaecati laborum adipisci, minus eius aut, reiciendis dolorum corrupti repellat explicabo aspernatur pariatur doloribus suscipit assumenda sapiente tempora?</p>
+    <p style="color: green;">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Excepturi libero nihil ullam obcaecati laborum adipisci, minus eius aut, reiciendis dolorum corrupti repellat explicabo aspernatur pariatur doloribus suscipit assumenda sapiente tempora?</p>
+    <p style="color: red;">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Excepturi libero nihil ullam obcaecati laborum adipisci, minus eius aut, reiciendis dolorum corrupti repellat explicabo aspernatur pariatur doloribus suscipit assumenda sapiente tempora?</p>
+    <div id="box01" style="background-color: black; color: white;padding: 3px;">
+        <h2 style="color: red;font-family: 'Courier New', Courier, monospace;">Exercice 1</h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Repudiandae, eum.</p>
+    </div>
+
+    <!-- content-for-internal-css -->
+     <div id="internal-css">
+        <h2>Exercice 2</h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Repudiandae, eum. Lorem ipsum dolor sit amet consectetur adipisicing elit. Repudiandae, eum.Lorem ipsum dolor sit amet consectetur adipisicing elit. Repudiandae, eum.Lorem ipsum dolor sit amet consectetur adipisicing elit. Repudiandae, eum.</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Repudiandae, eum.Lorem ipsum dolor sit amet consectetur adipisicing elit. Repudiandae, eum.Lorem ipsum dolor sit amet consectetur adipisicing elit. Repudiandae, eum.Lorem ipsum dolor sit amet consectetur adipisicing elit. Repudiandae, eum.</p>
+
+     </div>
+
+     <!-- external sylesheet content -->
+     <div id="external-css">
+        <h2>Exercice 3</h2>
+        <p class="odd">Lorem ipsum dolor sit amet consectetur adipisicing elit. Repudiandae, eum. Lorem ipsum dolor sit amet consectetur adipisicing elit. Repudiandae, eum.Lorem ipsum dolor sit amet consectetur adipisicing elit. Repudiandae, eum.Lorem ipsum dolor sit amet consectetur adipisicing elit. Repudiandae, eum.</p>
+        <p class="even">Lorem ipsum dolor sit amet consectetur adipisicing elit. Repudiandae, eum. Lorem ipsum dolor sit amet consectetur adipisicing elit. Repudiandae, eum.Lorem ipsum dolor sit amet consectetur adipisicing elit. Repudiandae, eum.Lorem ipsum dolor sit amet consectetur adipisicing elit. Repudiandae, eum.</p>
+        <p class="odd">Lorem ipsum dolor sit amet consectetur adipisicing elit. Repudiandae, eum. Lorem ipsum dolor sit amet consectetur adipisicing elit. Repudiandae, eum.Lorem ipsum dolor sit amet consectetur adipisicing elit. Repudiandae, eum.Lorem ipsum dolor sit amet consectetur adipisicing elit. Repudiandae, eum.</p>
+        <p class="even">Lorem ipsum dolor sit amet consectetur adipisicing elit. Repudiandae, eum. Lorem ipsum dolor sit amet consectetur adipisicing elit. Repudiandae, eum.Lorem ipsum dolor sit amet consectetur adipisicing elit. Repudiandae, eum.Lorem ipsum dolor sit amet consectetur adipisicing elit. Repudiandae, eum.</p>
+     </div>
+</body>
+</html>

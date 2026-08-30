@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day 05 — Sizing & Dimensions</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Day 05 — Sizing & Dimensions</h1>
+    <h2>All CSS Dimension Properties</h2>
+    <table>
+        <thead>
+        <tr>
+            <th>Property</th>
+            <th>Description</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+            <td><code>height</code></td>
+            <td>Sets the height of an element</td>
+        </tr>
+        <tr>
+            <td><code>max-height</code></td>
+            <td>Sets the maximum height of an element</td>
+        </tr>
+        <tr>
+            <td><code>max-width</code></td>
+            <td>Sets the maximum width of an element</td>
+        </tr>
+        <tr>
+            <td><code>min-height</code></td>
+            <td>Sets the minimum height of an element</td>
+        </tr>
+        <tr>
+            <td><code>min-width</code></td>
+            <td>Sets the minimum width of an element</td>
+        </tr>
+        <tr>
+            <td><code>width</code></td>
+            <td>Sets the width of an element</td>
+        </tr>
+        </tbody>
+    </table>
+    <br>
+    <hr>
+    <h3>Set the height and width of elements</h3>
+    <p>original image 640x418 px</p>
+    <img class="one" src="astro.jpg" alt="Astro">
+    <p>Sized image 200x200 px</p>
+    <img class="two" src="astro.jpg" alt="Astro">
+    <p>Sized image 300x200 px</p>
+    <img class="three" src="astro.jpg" alt="Astro">
+    <hr>
+    <h3>Set the height and width in %</h3>
+    <p>Sized image width 100% height 50%</p>
+    <img class="four" src="astro.jpg" alt="Astro">
+    <p>Sized image width 50% height 50%</p>
+    <img class="five" src="astro.jpg" alt="Astro">
+    <hr>
+    <h3>Set the max-width and min-width of an element</h3>
+    <p>Resize the browser window to see the effect.</p>
+    <div class="one">
+        This is some text. This is some text. This is some text.
+        This is some text. This is some text. This is some text.
+        This is some text. This is some text. This is some text.
+    </div>
+    <h3>Set the max-height and min-height of an element</h3>
+    <p>Resize the browser window to see the effect.</p>
+
+    <div class="two">This is some text. This is some text. This is some text.
+    This is some text. This is some text. This is some text.
+    This is some text. This is some text. This is some text.</div>
+    
+    <br>
+    <div class="overflow-div" id="overflow-div1">
+        <strong>#div1</strong>: Small words are displayed normally, but a long word like <span
+        style="color: red;">supercalifragilisticexpialidocious</span> is too long so it will overflow past the
+        edge of the line-break
+    </div>
+    <div class="overflow-div" id="overflow-div2">
+        <strong>#div2</strong>: Small words are displayed normally, but a long word like <span
+        style="color: red;">supercalifragilisticexpialidocious</span> will be split at the line break and continue
+        on the next line.
+    </div>
+    <div style="clear: both;"></div><br>
+    <div class="overflow" id="div-x">
+        If this div is too small to display its contents,
+        the content to the left and right will be clipped.
+    </div>
+    <div class="overflow" id="div-y">
+        If this div is too small to display its contents,
+        the content to the top and bottom will be clipped.
+    </div>
+    <div style="clear: both;"></div><br>
+    <div id="overflow-scroll">
+        This div is too small to display its contents to display the effects of the overflow property.
+    </div>
+    <br>
+    <div id="overflow-visible">
+        Even if this div is too small to display its contents, the content is not clipped.
+    </div>
+    <br>
+    <div class="container">
+        <img class="astro-img" src="astro.jpg" alt="Atro" >
+        <div class="astro-text">
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Aperiam corporis officiis sint porro nostrum omnis hic neque accusantium voluptatibus explicabo voluptas incidunt, magni ex aliquam. Facilis magni odit harum qui.</p>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Aperiam corporis officiis sint porro nostrum omnis hic neque accusantium voluptatibus explicabo voluptas incidunt, magni ex aliquam. Facilis magni odit harum qui.</p>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Aperiam corporis officiis sint porro nostrum omnis hic neque accusantium voluptatibus explicabo voluptas incidunt, magni ex aliquam. Facilis magni odit harum qui.</p>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Officia eligendi ipsam ipsum sequi magni quod nisi, facere veritatis. Iusto est repellat eos ratione possimus, odit odio quaerat numquam nulla ipsam.</p>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Aperiam corporis officiis sint porro nostrum omnis hic neque accusantium voluptatibus explicabo voluptas incidunt, magni ex aliquam. Facilis magni odit harum qui.</p>
+        </div>
+    </div>
+</body>
+</html>

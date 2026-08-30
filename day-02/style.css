@@ -1,0 +1,155 @@
+/* #current-color div{
+    border: 1px solid red;
+} */
+#parent-current-color{
+    height: 300px;
+    width: 300px;
+    padding: 10px;
+    color: red;
+    border: 3px solid currentColor;
+}
+.child-current-color{
+    height: 100px;
+    width: 100px;
+    margin: 5px;
+    border: 1px solid currentColor;
+}
+.some-class {
+    /* This is equivalent to using the color keyword 'blue' */
+    color: #0000FF;
+}
+.also-blue {
+    /* If you want to specify each range value with a single number, you can!
+    This is equivalent to '#0000FF' (and 'blue') */
+    color: #00F;
+}
+.some-class {
+    /* Scalar RGB, equivalent to 'green'*/
+    color: rgb(0, 255, 0);
+}
+.also-green {
+/* Percentile RGB values*/
+color: rgb(0%, 100%, 0%);
+}
+.some-class {
+    /* Scalar RGB, equivalent to 'red'*/
+    color: rgb(255, 0, 0);
+}
+.also-red {
+/* Percentile RGB values*/
+color: rgb(100%, 0%, 0%);
+}
+/* Syntax
+rgba(<red>, <green>, <blue>, <alpha>);
+Value Description
+<red> an integer from 0 - 255 or percentage from 0 - 100%
+<green> an integer from 0 - 255 or percentage from 0 - 100%
+<blue> an integer from 0 - 255 or percentage from 0 - 100%
+<alpha> a number from 0 - 1, where 0.0 is fully transparent and 1.0 is fully opaque */
+.red {
+    /* Opaque red */
+    color: rgba(255, 0, 0, 1);
+}
+.red-50p {
+    /* Half-translucent red. */
+    color: rgba(255, 0, 0, .5);
+}
+
+/* HSL stands for hue ("which color"), saturation ("how much color") and lightness ("how much white").
+Hue is represented as an angle from 0° to 360° (without units), while saturation and lightness are represented as
+percentages. */
+p {
+    color: hsl(240, 100%, 50%); /* Blue */
+}
+p{
+    color: hsl(104, 81%, 56%); /* Green */
+}
+/* A saturation of 0% always produces a grayscale color; changing the hue has no effect.
+A lightness of 0% always produces black, and 100% always produces white; changing the hue or saturation
+has no effect. */
+p{
+    color: hsl(0, 0%, 50%); /* Gray */
+}
+p{
+    color: hsl(0, 0%, 0%); /* Black */
+}
+p{
+    color: hsl(0, 0%, 100%); /* White */
+}
+p{
+    color: hsl(357, 81%, 56%); 
+}
+/* Similar to hsl() notation, but with an added alpha (opacity) value. */
+.p{
+    color:hsla(240, 100%, 50%, 0); /* transparent */
+}
+.p{
+    color: hsla(240, 100%, 50%, 0.5) /* half-translucent blue */;
+}
+.t{
+    color : hsla(240, 100%, 50%, 1); /* fully opaque blue */
+}
+ /* Creating scalable elements using rems and ems */
+ html{
+    font-size: 16px;
+ }
+
+ input[type="button"]{
+    font-size: 1rem;
+    padding: 0.5em 2em;
+ }
+
+ input[type="range"]{
+    font-size: 1rem;
+    width: 10em;
+ }
+
+ input[type="text"]{
+    font-size: 1rem;
+    padding: 0.5em;
+ }
+ /* Font size with rem */
+ #rem-h1{
+    font-size: 3rem; /* 48px */
+ }
+ #rem-p{
+    font-size: 1.5rem; /* 24px */
+ }
+ #li01{
+    font-size: 0.625rem;
+ }
+ #li02{
+    font-size: 0.75rem;
+ }
+ #li03{
+    font-size: 0.875rem;
+ }
+ #li04{
+    font-size: 1rem;
+ }
+ #li05{
+    font-size: 1.125rem;
+ }
+ #li06{
+    font-size: 1.25rem;
+ }
+ #li07{
+    font-size: 1.5rem;
+ }
+ #li08{
+    font-size: 1.875rem;
+ }
+ #li09{
+    font-size: 2rem;
+ }
+/* 
+  Equation:  ( Parent Container`s width ) * ( Percentage(%) ) = Output
+ */
+ .parent{
+    background-color: blue;
+    width: 100px;
+}
+.child{
+    background-color: green;
+    width: 50%; /* 50% of parent container */ 
+}
