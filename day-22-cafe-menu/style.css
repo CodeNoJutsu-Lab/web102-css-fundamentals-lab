@@ -1,0 +1,19 @@
+/* Day 22 — Café Menu
+   Starter stylesheet — edit to meet the requirements in README.md.
+   index.html already links this file. */
+
+.menu {
+  /* TODO: max-width + margin auto (center it) */
+  padding: 20px;
+  background-color: #deb887;
+}
+h1, h2 {
+  /* TODO: font-family + letter-spacing */
+  text-align: center;
+}
+.item {
+  /* TODO: flex space-between for name + price */
+}
+footer {
+  text-align: center;
+}
