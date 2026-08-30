@@ -1,0 +1,16 @@
+/* Day 05 — Sizing & Dimensions
+   Starter stylesheet — edit to meet the requirements in README.md.
+   index.html already links this file. */
+
+article {
+  /* TODO: max-width for readable lines */
+}
+.half {
+  /* TODO: width: 75% of parent */
+}
+.scroll-area {
+  /* TODO: height + overflow */
+}
+.full-width {
+  /* TODO: width: 100vw */
+}
