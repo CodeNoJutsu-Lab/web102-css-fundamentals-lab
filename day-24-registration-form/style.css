@@ -1,0 +1,23 @@
+/* Day 24 — Registration Form
+   Starter stylesheet — edit to meet the requirements in README.md.
+   index.html already links this file. */
+
+* { box-sizing: border-box; }
+body {
+  /* TODO: page background */
+}
+form {
+  /* TODO: card, max-width, padding, rounded */
+}
+input, select, textarea {
+  /* TODO: consistent field styling */
+}
+input:focus {
+  /* TODO: focus state */
+}
+input[type="submit"] {
+  /* TODO: submit button */
+}
+input[type="submit"]:hover {
+  /* TODO */
+}
